@@ -9,10 +9,9 @@ Azure Data Engineer | PySpark | Databricks | Azure Data Factory | SQL
   I design reliable, incremental data pipelines and scalable lakehouse architectures.
 </p>
 
-<p align="center">
-  <a href="https://imdhilipkumar.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
-  </a>
+<a href="https://imdhilipkumar.github.io/">
+  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
   <a href="https://www.linkedin.com/in/dhilipkumar20">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>

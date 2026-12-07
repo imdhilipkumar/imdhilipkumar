@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+<title id="title">Dhilip Kumar — Azure Data Engineer</title><desc id="desc">Building scalable cloud-native data platforms</desc>
+<rect width="1000" height="260" rx="12" fill="#0B2341"/>
+<g fill="none" stroke="#38BDF8" stroke-width="2"><path d="M270 52 Q385 5 500 38 T730 30" opacity=".65"/><path d="M270 30 Q385 70 500 35 T730 52" opacity=".3"/></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><text x="500" y="104" font-size="38" font-weight="700" fill="#FFFFFF">DHILIP KUMAR</text><text x="500" y="150" font-size="25" font-weight="600" fill="#38BDF8">AZURE DATA ENGINEER</text><text x="500" y="190" font-size="21" fill="#B8DDF5">Building scalable cloud-native data platforms</text><text x="500" y="227" font-size="17" fill="#B8DDF5">ADF · Databricks · PySpark · Delta Lake · Python · SQL</text></g>
+</svg>

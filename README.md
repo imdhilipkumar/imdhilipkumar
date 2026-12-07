@@ -1,23 +1,11 @@
-
-<h1 align="center">Hi there, I'm Dhilip Kumar 👋</h1>
-
-<h3 align="center">
-Azure Data Engineer | PySpark | Databricks | Azure Data Factory | SQL
-</h3>
-
 <p align="center">
-  I design reliable, incremental data pipelines and scalable lakehouse architectures.
+  <img src="./assets/header.svg" width="100%" alt="Dhilip Kumar — Azure Data Engineer" />
 </p>
 
-<a href="https://imdhilipkumar.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-  <a href="https://www.linkedin.com/in/dhilipkumar20">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:dhilipkumar.tech@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+<p align="center">
+  <a href="https://imdhilipkumar.github.io/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/dhilipkumar20"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:dhilipkumar.tech@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
